@@ -7,7 +7,7 @@
   "slot": "2026-11-17T18:07",
   "publishedAt": "2026-11-17T15:08:46.146Z",
   "latest": {
-   "hours": 485.01,
+   "hours": 507.85,
    "views": 2400,
    "reach": 2009,
    "likes": 31,
@@ -63,7 +63,7 @@
   "slot": "2026-11-18T18:07",
   "publishedAt": "2026-11-18T15:08:53.258Z",
   "latest": {
-   "hours": 461.01,
+   "hours": 483.85,
    "views": 811,
    "reach": 700,
    "likes": 7,
@@ -119,7 +119,7 @@
   "slot": "2026-11-17T18:07",
   "publishedAt": "2026-11-17T15:09:05.903Z",
   "latest": {
-   "hours": 485,
+   "hours": 507.84,
    "views": 131,
    "reach": 110,
    "likes": 4,
@@ -247,6 +247,10 @@
    },
    {
     "date": "2026-12-07",
+    "followers": 0
+   },
+   {
+    "date": "2026-12-08",
     "followers": 0
    }
   ]
