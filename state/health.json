@@ -1,9 +1,9 @@
 {
- "changedAt": "2026-11-24 18:46",
+ "changedAt": "2026-12-24 15:21",
  "accounts": {
   "acc3": {
    "ok": false,
-   "code": "check",
+   "code": "reconnect",
    "since": "2026-11-19 16:49"
   }
  }
